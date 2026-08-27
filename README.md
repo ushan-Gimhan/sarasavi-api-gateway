@@ -1,10 +1,10 @@
 # SARASAVI API Gateway
 
-```
-Student Name:   S.K.M Ushan Gimhan
-Student ID:     241711098
-GCP Project ID: project-af908f5b-1cbf-40dc-9a7
-```
+**Author**: S.K.M Ushan Gimhan  
+**Student ID**: 241711098  
+**Slack Handle**: Ushan Gimhan  
+**Module**: ITS 2130 — Enterprise Cloud Architecture  
+**GCP Project ID**: `project-af908f5b-1cbf-40dc-9a7`
 
 ## Project Description
 Spring Cloud Gateway acting as the single entry point for all SARASAVI backend microservices. Routes incoming requests to the appropriate microservice via Eureka service discovery and provides CORS handling.
